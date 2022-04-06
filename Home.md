@@ -42,4 +42,4 @@
     - `/category add <settings>` - Add a category to the ticket system.
     - `/category edit <name> <settings>` - Edit a category.
     - `/category remove <name>` - Remove a category.
-  - *You can ping the user using `{user}` inside of the `embed-desc` or `embed-message` options!*
+  - *You can ping the user by using `{user}` inside of the `embed-desc` or `embed-message` options!*
