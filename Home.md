@@ -23,6 +23,7 @@
     - `/settings admin-role <role>` - Set the administrator role for tickets.
     - `/settings support-role <role>` - Set the support role for tickets.
     - `/settings menu <settings>` - Customize the ticket creation menu.
+    - `/settings logs <settings>` - Customize the logging system.
 - **Ticket** 📥
   - Commands used for tickets.
   - Usage: `/ticket <subcommand>`
