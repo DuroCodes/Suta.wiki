@@ -12,6 +12,8 @@
   - View ping between the bot and the servers.
 - Info - `/info`
   - View information about the bot, including server info.
+- Eval - `/eval <code>`
+  - Run the code provided.
 
 **Tickets:** 🎟
 
