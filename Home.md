@@ -46,3 +46,10 @@
     - `/category edit <name> <settings>` - Edit a category.
     - `/category remove <name>` - Remove a category.
   - *You can ping the user by using `{user}` inside of the `embed-desc` or `embed-message` options!*
+
+## **Self Hosting**
+
+- Run `git clone https://github.com/DuroCodes/Suta` to create a copy of the repository.
+- Rename the `.env.example` to `.env` and fill in your variables.
+- Run `npm i` to install npm dependencies.
+- Run your code with `tsc && ts-node src/main.ts` or `tsc && node dist/main.js`.
